@@ -1,0 +1,18 @@
+label = "Void (neutral black)"
+
+[colors]
+background = "#050709"
+surface = "#0a0e11"
+panel = "#121a1f"
+accent = "#3dff8f"
+text = "#d3dee3"
+dim = "#7b909a"
+track = "#1d2c33"
+download = "#3dff8f"
+upload = "#2de2ff"
+error = "#ff4d6a"
+special = "#b794ff"
+warning = "#ffb84d"
+
+[startup]
+scene = "void"

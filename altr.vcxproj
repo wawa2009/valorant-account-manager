@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7824B313-316C-49BA-81C7-DF250B96B331}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <VcpkgRoot Condition="'$(VcpkgRoot)'==''">C:\vcpkg\</VcpkgRoot>
+    <VcpkgEnableManifest>true</VcpkgEnableManifest>
+    <VcpkgUseStatic>true</VcpkgUseStatic>
+    <VcpkgInstalledDir>$(MSBuildThisFileDirectory)build\vs\vcpkg_installed\</VcpkgInstalledDir>
+    <ProjectName>altr source</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <WholeProgramOptimization Condition="'$(Configuration)'=='Release'">true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="$(VcpkgRoot)scripts\buildsystems\msbuild\vcpkg.props" />
+  <Import Project="altr.props" />
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+    <OutDir>$(MSBuildThisFileDirectory)dist\</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetName>altr</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Link>
+      <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\ui\ui.cpp" />
+    <ClInclude Include="src\core\actions.hpp" />
+    <ClInclude Include="src\brand.hpp" />
+    <ClInclude Include="src\platform\crypto.hpp" />
+    <ClInclude Include="src\gfx\fx.hpp" />
+    <ClInclude Include="src\gfx\logo.hpp" />
+    <ClInclude Include="src\core\riot.hpp" />
+    <ClInclude Include="src\gfx\scenes.hpp" />
+    <ClInclude Include="src\core\store.hpp" />
+    <ClInclude Include="src\ui\ui.hpp" />
+    <ClInclude Include="src\ui\view.hpp" />
+    <ClInclude Include="src\platform\win.hpp" />
+    <None Include="README.md" />
+    <None Include="themes\abyss.toml" />
+    <None Include="themes\amber.toml" />
+    <None Include="themes\christmas.toml" />
+    <None Include="themes\cyberpunk.toml" />
+    <None Include="themes\deepsea.toml" />
+    <None Include="themes\dracula.toml" />
+    <None Include="themes\halloween.toml" />
+    <None Include="themes\hyperwave.toml" />
+    <None Include="themes\inferno.toml" />
+    <None Include="themes\matrix.toml" />
+    <None Include="themes\sakura.toml" />
+    <None Include="themes\void.toml" />
+    <None Include="themes\winter.toml" />
+    <None Include="themes\_template.toml" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Import Project="$(VcpkgRoot)scripts\buildsystems\msbuild\vcpkg.targets" />
+</Project>

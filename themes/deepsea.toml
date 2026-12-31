@@ -1,0 +1,21 @@
+label = "Deep Sea"
+
+[colors]
+background = "#010d14"
+surface = "#041a24"
+panel = "#08303f"
+accent = "#2ee6c8"
+text = "#dcf7f5"
+dim = "#6fa3ab"
+track = "#0d3c4c"
+download = "#6bff9e"
+upload = "#4db5ff"
+error = "#ff6f61"
+special = "#a99bff"
+warning = "#ffd166"
+
+[startup]
+logo = ["#2ee6c8", "#4db5ff", "#a99bff", "#2ee6c8"]
+weather = "oO°·"
+fall = -0.7
+scene = "deepsea"

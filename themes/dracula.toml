@@ -1,0 +1,21 @@
+label = "Dracula"
+
+[colors]
+background = "#282a36"
+surface = "#21222c"
+panel = "#44475a"
+accent = "#bd93f9"
+text = "#f8f8f2"
+dim = "#9aa5d1"
+track = "#44475a"
+download = "#50fa7b"
+upload = "#8be9fd"
+error = "#ff6e6e"
+special = "#ff79c6"
+warning = "#ffb86c"
+
+[startup]
+logo = ["#bd93f9", "#ff79c6", "#ff5555", "#ff79c6"]
+weather = "·."
+fall = -0.3
+scene = "dracula"

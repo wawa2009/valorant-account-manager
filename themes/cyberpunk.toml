@@ -1,0 +1,19 @@
+label = "Cyberpunk"
+
+[colors]
+background = "#07080c"
+surface = "#0d1016"
+panel = "#16232b"
+accent = "#fcee0a"
+text = "#eefbfc"
+dim = "#74a3ab"
+track = "#17333b"
+download = "#00f0ff"
+upload = "#ffc400"
+error = "#ff3b52"
+special = "#d18bff"
+warning = "#ff8a1f"
+
+[startup]
+logo = ["#fcee0a", "#fcee0a", "#00f0ff", "#fcee0a"]
+scene = "cyberpunk"

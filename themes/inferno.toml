@@ -1,0 +1,21 @@
+label = "Inferno"
+
+[colors]
+background = "#0f0502"
+surface = "#1c0a04"
+panel = "#361407"
+accent = "#ff6a1f"
+text = "#ffe8d6"
+dim = "#bd8468"
+track = "#45200f"
+download = "#ffd23f"
+upload = "#6fd6ff"
+error = "#ff4055"
+special = "#ff8ad0"
+warning = "#ffa64d"
+
+[startup]
+logo = ["#ff3b1f", "#ff6a1f", "#ffd23f", "#ff6a1f"]
+weather = "·•*.'"
+fall = -1.6
+scene = "inferno"

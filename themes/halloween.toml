@@ -1,0 +1,21 @@
+label = "Halloween"
+
+[colors]
+background = "#0b0610"
+surface = "#150c1d"
+panel = "#271536"
+accent = "#ff8a1f"
+text = "#ffe9d1"
+dim = "#a58bb5"
+track = "#321d42"
+download = "#8dff3a"
+upload = "#c58bff"
+error = "#ff4b4b"
+special = "#ff7ad9"
+warning = "#ffd23f"
+
+[startup]
+logo = ["#ff8a1f", "#ffd23f", "#8dff3a", "#a24dff"]
+weather = "·."
+fall = -0.4
+scene = "halloween"

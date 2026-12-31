@@ -1,0 +1,19 @@
+label = "Amber Terminal"
+
+[colors]
+background = "#0d0800"
+surface = "#171003"
+panel = "#2b1e06"
+accent = "#ffb000"
+text = "#ffd98a"
+dim = "#b3873a"
+track = "#3a2909"
+download = "#ffe98a"
+upload = "#ff8c1a"
+error = "#ff5436"
+special = "#e0b878"
+warning = "#ffcc4d"
+
+[startup]
+logo = ["#ffb000", "#ffd98a", "#ff8c1a"]
+scene = "amber"

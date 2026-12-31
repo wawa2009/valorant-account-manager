@@ -1,0 +1,5 @@
+{
+  "name": "altr",
+  "version-string": "0.1.0",
+  "dependencies": ["ftxui", "nlohmann-json", "tomlplusplus"]
+}

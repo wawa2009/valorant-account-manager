@@ -1,0 +1,21 @@
+label = "Christmas"
+
+[colors]
+background = "#04120b"
+surface = "#081d12"
+panel = "#10331f"
+accent = "#ff5a5a"
+text = "#fff6e5"
+dim = "#8fb39b"
+track = "#1a4029"
+download = "#5cf27e"
+upload = "#8fd8ff"
+error = "#ff8a3d"
+special = "#e3b5ff"
+warning = "#ffe08a"
+
+[startup]
+logo = ["#ff5a5a", "#fff6e5", "#5cf27e", "#ffd35c"]
+weather = "*·•."
+fall = 0.45
+scene = "christmas"

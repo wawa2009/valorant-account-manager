@@ -1,0 +1,21 @@
+label = "Winter"
+
+[colors]
+background = "#06101c"
+surface = "#0b1a2b"
+panel = "#14304a"
+accent = "#a8e1ff"
+text = "#eef7ff"
+dim = "#86a5bf"
+track = "#1b3850"
+download = "#7df0c8"
+upload = "#6cb8ff"
+error = "#ff6b81"
+special = "#c3b5ff"
+warning = "#ffd48a"
+
+[startup]
+logo = ["#ffffff", "#a8e1ff", "#6cb8ff", "#a8e1ff"]
+weather = "*·•*."
+fall = 0.6
+scene = "winter"

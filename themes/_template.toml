@@ -1,0 +1,28 @@
+# Make your own theme: copy this file into a "themes" folder next to altr.exe, give it a new
+# name such as mytheme.toml, and change the colours. It appears the next time the app starts
+# (press V). Files whose names start with _ are ignored, and so is a file with a mistake in it.
+
+label = "My theme"
+
+# Every colour is written as "#rrggbb". Leave a line out to use the Void theme's colour.
+[colors]
+background = "#050709"
+surface = "#0a0e11"     # not used here
+panel = "#121a1f"       # not used here
+accent = "#3dff8f"      # titles, borders and the selected item
+text = "#d3dee3"
+dim = "#7b909a"         # labels
+track = "#1d2c33"       # empty part of progress bars, dotted lines
+download = "#3dff8f"
+upload = "#2de2ff"
+error = "#ff4d6a"
+special = "#b794ff"     # Night Market
+warning = "#ffb84d"
+
+# The startup animation. Everything here is optional.
+[startup]
+logo = ["#3dff8f", "#2de2ff"]   # colours the logo cycles through
+scene = "void"                  # the intro: void, abyss, deepsea, amber, christmas, winter, halloween,
+                                # dracula, cyberpunk, hyperwave, inferno, matrix or sakura
+# weather = "*.o"               # characters that drift across the main screen
+# fall = 0.6                    # speed of that weather; a negative number makes it rise

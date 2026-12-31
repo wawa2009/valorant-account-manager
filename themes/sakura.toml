@@ -1,0 +1,21 @@
+label = "Sakura"
+
+[colors]
+background = "#160a12"
+surface = "#210f1b"
+panel = "#391a2e"
+accent = "#ff9ec7"
+text = "#ffeef5"
+dim = "#c08ba6"
+track = "#45223a"
+download = "#a8e6a1"
+upload = "#9fd0ff"
+error = "#ff5c7a"
+special = "#d9b3ff"
+warning = "#ffcf8a"
+
+[startup]
+logo = ["#ff9ec7", "#ffd6e8", "#ff6fae", "#d9b3ff"]
+weather = "•·°*,"
+fall = 0.5
+scene = "sakura"

@@ -1,0 +1,19 @@
+label = "Hyperwave"
+
+[colors]
+background = "#0b0221"
+surface = "#150535"
+panel = "#240a52"
+accent = "#ff3ea5"
+text = "#f3e1ff"
+dim = "#a286cf"
+track = "#35155f"
+download = "#00f5d4"
+upload = "#ff9e3d"
+error = "#ff5470"
+special = "#b388ff"
+warning = "#ffe45e"
+
+[startup]
+logo = ["#ff3ea5", "#b14cff", "#22d3ff", "#ff9e3d"]
+scene = "hyperwave"

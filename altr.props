@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings shared by altr.vcxproj and tests.vcxproj. -->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <IntDir>$(MSBuildThisFileDirectory)build\vs\obj\$(MSBuildProjectName)\$(Configuration)\</IntDir>
+    <OutDir>$(MSBuildThisFileDirectory)build\vs\$(Configuration)\</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <WarningLevel>Level4</WarningLevel>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)src;$(MSBuildThisFileDirectory)src\core;$(MSBuildThisFileDirectory)src\platform;$(MSBuildThisFileDirectory)src\gfx;$(MSBuildThisFileDirectory)src\ui</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <RuntimeLibrary Condition="'$(Configuration)'=='Debug'">MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeLibrary Condition="'$(Configuration)'=='Release'">MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <AdditionalDependencies>winhttp.lib;bcrypt.lib;crypt32.lib;advapi32.lib;gdi32.lib;shell32.lib;ole32.lib;uuid.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\platform\win.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\platform\crypto.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\core\store.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\core\riot.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\core\actions.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\gfx\fx.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\gfx\scenes.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\gfx\logo.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\ui\view.cpp" />
+    <ResourceCompile Include="$(MSBuildThisFileDirectory)themes\themes.rc" />
+  </ItemGroup>
+</Project>
