@@ -256,7 +256,3 @@ The large intro logo is drawn from the name. Changing `BRAND_ID` starts settings
 
 Valorant, League of Legends, Riot Games and all associated properties are trademarks or registered trademarks of
 Riot Games, Inc.
-
-## License
-
-Released under the [MIT License](LICENSE).
