@@ -88,7 +88,7 @@ To build it you also need:
 ## Build
 
 ```powershell
-git clone https://github.com/269s/valorant-account-manager.git
+git clone https://github.com/wawa2009/valorant-account-manager.git
 cd valorant-account-manager
 ```
 
@@ -244,7 +244,8 @@ The large intro logo is drawn from the name. Changing `BRAND_ID` starts settings
 
 ## Credits
 
-- **[Vantage](https://github.com/vgcarchive/vantage)**, my friend's original app (by naraaalt). altr is a fork of it,
+- **@wawa2009** — Author / Owner.
+- **[Vantage](https://github.com/vgcarchive/vantage)**, my friend's original app (by @wawa2009). altr is a fork of it,
   and owes it the account switching and the way it talks to Riot.
 - **Claude** (Anthropic's AI model), for assisting with the translation to C++ and porting features.
 - The animation and themes are inspired by qbittomon.
