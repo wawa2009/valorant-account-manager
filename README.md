@@ -42,7 +42,6 @@ account's store, locker, rank and penalties without opening the game. It is writ
 - [Troubleshooting](#troubleshooting)
 - [Project layout](#project-layout)
 - [Credits](#credits)
-- [License](#license)
 
 ## Features
 
